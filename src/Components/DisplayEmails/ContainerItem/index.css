@@ -1,0 +1,98 @@
+.container-card {
+  width: 100%;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  padding: 15px 20px;
+  margin: 15px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.container-card:hover {
+  transform: scale(1.02);
+  background-color: #f0f0f0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.subject {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+}
+
+.badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  color: #fff;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.badge.easy {
+  background-color: #28a745;
+}
+
+.badge.medium {
+  background-color: #ffc107;
+  color: #222;
+}
+
+.badge.hard {
+  background-color: #dc3545;
+}
+
+.content {
+  margin: 12px 0;
+  color: #444;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #666;
+  margin-top: 10px;
+}
+
+li {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.complete-button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  align-self: flex-end;
+  transition: background-color 0.3s ease;
+}
+
+.complete-button:hover {
+  background-color: #43a047;
+}
+
+.completed {
+  background-color: #65e683;
+  border-left: 6px solid #029807;
+}
+
+.not-completed {
+  background-color: #eea3a9;
+  border-left: 6px solid #dc3545;
+}

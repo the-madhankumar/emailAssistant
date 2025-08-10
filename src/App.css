@@ -1,0 +1,20 @@
+.main-layout {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+  background-color: #f0f2f5;
+}
+
+.left-panel {
+  width: 380px;
+  background-color: #ffffff;
+  border-right: 1px solid #ddd;
+  padding: 20px;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.right-panel {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
